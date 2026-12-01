@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-31T09:22:14.748Z",
+  "updatedAt": "2026-12-01T20:34:25.326Z",
   "publications": [
     {
       "title": "Bridging Thought and Action: Taming Long-Horizon Instability in Open-Source LLM Agents with a MetaTool-Enhanced ROS Framework",
@@ -27,15 +27,6 @@
       "citations": 1,
       "authors": "KA Mahmud, F Ahmed, R Siddiq, S Sobhan",
       "hoverText": "Authors: KA Mahmud, F Ahmed, R Siddiq, S Sobhan\nPublished in: 2025 7th International Conference on Electrical Information and …, 2025"
-    },
-    {
-      "title": "We Made a Robot That Plays Chess With Us — Here’s How",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=NixBC9MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=NixBC9MAAAAJ:hC7cP41nSMkC",
-      "venue": "Medium, 2023",
-      "year": "2023",
-      "citations": 0,
-      "authors": "K Abrar Mahmud, S Yousuf, U Sain",
-      "hoverText": "Authors: K Abrar Mahmud, S Yousuf, U Sain\nPublished in: Medium, 2023"
     }
   ]
 }
